@@ -8,7 +8,7 @@ I'm a Full-Stack Developer based in Rotterdam, the Netherlands. With a passion f
   <tr>
     <td>
 		<a href="https://discord.com/users/290131759159443457" target="_blank" rel="nofollow">
-			<img src="https://lanyard-profile-readme.vercel.app/api/290131759159443457?idleMessage=Probably%20doing%20something%20else..." alt="Discord Presence" align="center">
+			<img src="https://lanyard.cnrad.dev/api/290131759159443457" alt="Discord Presence" align="center">
 		</a>
     </td>
   </tr>
