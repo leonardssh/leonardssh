@@ -9,4 +9,4 @@ Co-Founder of [JADE.MP](https://jade.mp/), a multiplayer gaming platform built o
 
 Interested in software architecture, distributed systems, and open-source development.
 
-[Me](https://leonard.sh) · [LinkedIn](https://www.linkedin.com/in/leonardssh/) · [Discord](https://discord.com/users/290131759159443457)
+[Me](https://leonards.sh) · [LinkedIn](https://www.linkedin.com/in/leonardssh/)
